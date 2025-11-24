@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <title>Суперкар LEGO Technic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="brand">LEGO<span>Technic</span></div>
+        <nav class="main-nav">
+            <a href="#hero">Головна</a>
+            <a href="#about">Про модель</a>
+            <a href="#features">Особливості</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contact">Контакти</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO (Екран 1) -->
+    <section id="hero" class="section hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="eyebrow">Суперкар LEGO Technic</p>
+                <h1>Твій перший власний болід класу суперкар.</h1>
+                <p class="hero-sub">
+                    Деталізована модель із реалістичною підвіскою, кермом та двигуном.
+                    Створи колекційний експонат, який хочеться показувати всім.
+                </p>
+                <div class="hero-actions">
+                    <a href="#gallery" class="btn btn-primary">Переглянути фото</a>
+                    <a href="#features" class="btn btn-ghost">Що всередині набору</a>
+                </div>
+                <p class="hero-meta">Понад 1000 деталей · Вік 12+ · Рівень: просунутий</p>
+            </div>
+            <div class="hero-image-wrap">
+                <!-- заміни car1.jpg на своє фото, файл у папці img -->
+                <img src="img/car1.jpg" alt="Суперкар LEGO Technic" class="hero-image" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Чорний банер як у Squarespace -->
+    <section class="strip">
+        <div class="container strip-inner">
+            <span class="strip-logo">TECHNIC</span>
+            <span class="strip-text">Створено для тих, хто любить швидкість, деталі й конструкцію.</span>
+            <a href="#contact" class="strip-link">Замовити консультацію</a>
+        </div>
+    </section>
+
+    <!-- Про модель (Екран 2) -->
+    <section id="about" class="section about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>Модель, що виглядає як справжній болід.</h2>
+                <p>
+                    Цей суперкар LEGO Technic створений для тих, хто хоче відчути себе
+                    інженером-проєктувальником. Кожен елемент — від форми кузова до салону —
+                    продуманий так, щоб модель виглядала як реальний автомобіль преміум-класу.
+                </p>
+                <p>
+                    Під час збірки ти крок за кроком розумієш, як працюють підвіска,
+                    рульове керування та силова установка. У результаті отримуєш не просто
+                    іграшку, а повноцінний технічний проєкт.
+                </p>
+            </div>
+            <div class="about-facts">
+                <div class="fact">
+                    <span class="fact-label">Кількість деталей</span>
+                    <span class="fact-value">≈ 1200+</span>
+                </div>
+                <div class="fact">
+                    <span class="fact-label">Час збірки</span>
+                    <span class="fact-value">3–6 год</span>
+                </div>
+                <div class="fact">
+                    <span class="fact-label">Рівень складності</span>
+                    <span class="fact-value">Середній / Високий</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Особливості (Екран 3, FLEXBOX) -->
+    <section id="features" class="section features">
+        <div class="container">
+            <header class="section-header">
+                <p class="eyebrow">Що робить цей набір особливим</p>
+                <h2>Ключові функції суперкара.</h2>
+            </header>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3>Реалістична підвіска</h3>
+                    <p>
+                        Робоча підвіска на обох осях дозволяє моделі “відпрацьовувати”
+                        нерівності та виглядає максимально наближено до справжнього авто.
+                    </p>
+                </article>
+                <article class="feature-card">
+                    <h3>Керовані передні колеса</h3>
+                    <p>
+                        Рульове керування працює через кермо в салоні або додатковий
+                        елемент зверху кузова — ти реально “керуєш” авто на полиці.
+                    </p>
+                </article>
+                <article class="feature-card">
+                    <h3>Деталізований двигун</h3>
+                    <p>
+                        Поршні рухаються під час прокручування коліс. Це наочно показує,
+                        як оберти колінвала перетворюються на рух машини.
+                    </p>
+                </article>
+                <article class="feature-card">
+                    <h3>Колекційний дизайн</h3>
+                    <p>
+                        Аеродинамічний кузов, спортивні диски та фірмове забарвлення
+                        роблять модель крутим елементом інтер’єру.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея (Екран 4) -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <header class="section-header center">
+                <p class="eyebrow">Галерея</p>
+                <h2>Побачити суперкар з різних ракурсів.</h2>
+            </header>
+
+            <div class="gallery-grid">
+                <!-- заміни car2 / car3 на свої фото -->
+                <figure class="gallery-item">
+                    <img src="img/car2.jpg" alt="Бічний ракурс LEGO Technic суперкара" />
+                </figure>
+                <figure class="gallery-item">
+                    <img src="img/car3.jpg" alt="Деталі салону LEGO Technic суперкара" />
+                </figure>
+                <figure class="gallery-item">
+                    <img src="img/car1.jpg" alt="Фронтальний ракурс LEGO Technic суперкара" />
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакти / CTA (Екран 5) -->
+    <section id="contact" class="section contact">
+        <div class="container contact-inner">
+            <div class="contact-text">
+                <p class="eyebrow">Потрібна порада?</p>
+                <h2>Допоможемо обрати набір або пояснити, що всередині.</h2>
+                <p>
+                    Напиши нам, якщо хочеш дізнатися, чи підійде цей суперкар для певного віку,
+                    скільки часу піде на збірку, або порівняти його з іншими Technic-наборами.
+                </p>
+                <div class="contact-box">
+                    <p><strong>Telegram / Viber:</strong> @lego_garage</p>
+                    <p><strong>Email:</strong> lego-garage@example.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span>© 2025 LEGO Technic Garage — навчальний проєкт.</span>
+        <span class="footer-note">Сайт створено для навчального модуля з веб-дизайну. Шебою Олександром</span>
+    </div>
+</footer>
+</body>
+</html>
